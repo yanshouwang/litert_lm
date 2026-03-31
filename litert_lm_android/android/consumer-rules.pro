@@ -1,0 +1,1 @@
+-keep class dev.zeekr.litert_lm_android.** { *; }

@@ -11,6 +11,9 @@ workspace:
   - litert_lm
   - litert_lm/example
 
+dependencies:
+  logging: ^1.3.0
+
 dev_dependencies:
   melos: ^7.5.0
 
